@@ -1,0 +1,21 @@
+{
+  "name": "n8n-workflow-manager",
+  "version": "1.0.0",
+  "description": "Complete toolkit for managing n8n workflows via API",
+  "main": "workflow-manager.js",
+  "scripts": {
+    "list": "node -e \"require('./workflow-manager.js'); new (require('./workflow-manager.js'))().listAll()\"",
+    "test": "node test-connection.js"
+  },
+  "keywords": [
+    "n8n",
+    "workflow",
+    "automation",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^2.6.1"
+  }
+}
